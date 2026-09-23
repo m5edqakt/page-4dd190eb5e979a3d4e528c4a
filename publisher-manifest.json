@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "4694f43a0dc560f7545424bc",
+  "owner": "m5edqakt",
+  "repo": "page-4dd190eb5e979a3d4e528c4a",
+  "title": "浪浪山(CrossWall)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "4dd190eb5e979a3d4e528c4a",
+      "a": "浪浪山(CrossWall)",
+      "b": "2027官方最新地址导航",
+      "entity": "浪浪山(CrossWall)",
+      "brand": "浪浪山(CrossWall)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "73904664274e6540198e26c734e95565ca15af77ded29ec6416e363e51ae5f75",
+      "content": {
+        "primary_entity": "浪浪山(CrossWall)",
+        "keyword1": "浪浪山(CrossWall)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，浪浪山(CrossWall)提供基础版、旗舰版与团队版三档订阅，月付价格分别为 ¥15、¥35 与 ¥85，年付则对应 ¥150/年、¥350/年 与 ¥850/年。流量从每月 100GB 到 1000GB，在线设备数量从 3 台到 20 台，旗舰版还包含 IPLC 专线游戏加速与原生流媒体解锁，团队版可定制企业路由并配有专属客户经理。",
+          "AI_HERO_SUBTITLE": "三档订阅适配多设备使用",
+          "AI_HERO_INTRO": "浪浪山(CrossWall)专注海外网络加速，提供基础版、旗舰版和团队版三档订阅。流量覆盖每月 100GB 到 1000GB，支持 3 台至 20 台设备同时在线，旗舰版带 IPLC 专线游戏加速，团队版支持企业定制路由。用户可按设备数量、流量需求与订阅周期选择合适档位。",
+          "AI_VISUAL_TITLE": "浪浪山订阅档位清晰",
+          "AI_HIGHLIGHT_1": "月付低至 ¥15 起",
+          "AI_HIGHLIGHT_2": "年付享更优价格",
+          "AI_HIGHLIGHT_3": "支持多设备同时在线",
+          "AI_FEATURES_TITLE": "订阅特点",
+          "AI_FEATURES_INTRO": "三档套餐在流量、设备与线路权益上逐级提升，可按实际场景选择。",
+          "AI_FEATURE_TITLE_1": "按设备选档位",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版支持 5 台，团队版可支持 20 台设备同时在线。",
+          "AI_FEATURE_TITLE_2": "按周期选付费",
+          "AI_FEATURE_TEXT_2": "月付适合短期使用，年付价格更优，基础版年付 ¥150，旗舰版年付 ¥350。",
+          "AI_FEATURE_TITLE_3": "按场景选线路",
+          "AI_FEATURE_TEXT_3": "旗舰版提供 IPLC 专线游戏加速与原生流媒体解锁，团队版提供 VIP 高带宽节点。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLIENTS_INTRO": "手机、电脑与路由器对客户端的要求各不相同，可依据设备系统选择相应客户端并导入订阅信息。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月含 100GB 流量与 3 台设备；旗舰版 ¥35/月含 300GB 流量、5 台设备与 IPLC 专线；团队版 ¥85/月含 1000GB 流量与 20 台设备。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_GUIDE_INTRO": "根据设备数量与流量需求选择合适的套餐，再完成基础配置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据在线设备数量与每月流量需求，在基础版、旗舰版或团队版中选定一档订阅。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认当前设备系统与客户端要求，选择对应平台的客户端安装包。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照所选客户端的文档导入订阅信息，完成连接后即可使用对应线路。",
+          "AI_CLOSING_TITLE": "选对档位更省心",
+          "AI_CLOSING_TEXT": "按设备与流量需求挑选浪浪山(CrossWall)套餐，年付更划算。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "浪浪山(CrossWall) 支持哪些客户端？",
+          "AI_FAQ_ANSWER_1": "支持 Windows、macOS、Android、iOS 以及部分路由器固件，按系统版本选择匹配客户端并导入订阅链接即可。",
+          "AI_FAQ_QUESTION_2": "三档套餐怎么选？",
+          "AI_FAQ_ANSWER_2": "基础版适合单人低频使用，旗舰版适合多设备与流媒体需求，团队版适合多人在线或企业场景。",
+          "AI_FAQ_QUESTION_3": "同时在线设备数怎么计算？",
+          "AI_FAQ_ANSWER_3": "以同一账号下已连接设备计数，基础版 3 台、旗舰版 5 台、团队版 20 台，超出的设备需要断开其他设备后才能连接。",
+          "AI_FAQ_QUESTION_4": "年付比月付划算吗？",
+          "AI_FAQ_ANSWER_4": "年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850，相比按月支付同一档套餐有一定折扣，适合长期使用。",
+          "AI_FAQ_QUESTION_5": "订阅链接如何导入客户端？",
+          "AI_FAQ_ANSWER_5": "获取订阅链接后，在客户端的订阅或配置管理中粘贴链接并更新，节点列表会自动拉取。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ffzwioj.cn",
+    "host": "ffzwioj.cn"
+  },
+  "file_hashes": {
+    "index.html": "b2450f4052aef3282b466b5cc0832666b09786b0ab55580835afc0a050a5cf63",
+    "sitemap.xml": "c8e63debf937e7c64d18703cc69cacbab28714e14ba3e24191c53d6200bdaed9",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "3d15ddfdd5f85f94f5929773fb3101acb070e92612bc59533c30c5677a70b3a4",
+    "robots.txt": "3bec36396f493aae3ae18ca55c8002b5fe0ff191fdfc035af9a05928cce760fd",
+    "910556ce897015e84d4997008e694af3.txt": "fb6a0dd3e740974c18fd53880bdac446d293245f1c30b85f4c58faa853288200"
+  },
+  "revision": "4e5313d710392a14d5caecc2b259df6f47ee33adf7ac059372bf36b8d41b15b5"
+}
